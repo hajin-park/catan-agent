@@ -1,0 +1,10 @@
+FROM ../blobs/gemma-4-12b-it-qat-q4_0.gguf
+
+TEMPLATE {{ .Prompt }}
+RENDERER gemma4
+PARSER gemma4
+
+PARAMETER temperature 0.7
+PARAMETER top_k 64
+PARAMETER top_p 0.95
+PARAMETER num_ctx 32768
